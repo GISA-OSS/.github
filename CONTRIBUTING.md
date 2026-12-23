@@ -73,8 +73,8 @@ For feature requests:
 ## Security Issues
 If you discover a security vulnerability, please do NOT open a public issue.
 <!-- provide project-specific contact information (if available) -->
-Instead, please report it to ctos@gisa.de.
-We will investigate promptly and keep you informed about the resolution.
+Instead, please report it privately via GitHub's **Report a vulnerability** button in the Security tab of the affected repository. 
+For details on the process, supported versions and what to include in your report, see our [Security Policy](SECURITY.md).
 
 ## Responsibilities
 The maintainers will check, approve or deny any pull requests or issues as soon as possible.
